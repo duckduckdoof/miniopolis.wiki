@@ -24,3 +24,5 @@ The following are tiles which a player can place to grow their development:
 * Sawmill (wood)
 * Mine (metal)
 * Quarry (rock)
+* Junction (connects buildings)
+* Foundation (turns land into workable ground)
