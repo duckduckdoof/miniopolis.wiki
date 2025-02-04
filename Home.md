@@ -1,1 +1,2 @@
-Welcome to the my-sim-game wiki!
+# Table of Contents
+
