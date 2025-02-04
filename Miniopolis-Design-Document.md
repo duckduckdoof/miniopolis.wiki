@@ -27,12 +27,12 @@ The following are tiles which a player can place to grow their development:
 * Quarry (rock)
 * Junction (connects any resource between buildings)
 * Foundation (turns land into workable ground)
+* Storage (can only be of one non-manpower resource type)
 
 ## Future Features
 
 * Underground, where metals/rocks are abundant (but require special structures to keep cave-ins from happening); would require special tile to allow the player to connect their development to underground.
 * Moving entities on the map (like animals for food)
 * Natural Disasters (each with their own affects/movement)
-* Storage (energy/resource)
 * Alternate energy forms (solar, wind, nuclear)
 * Fog-of-war (adds risk to exploration)
