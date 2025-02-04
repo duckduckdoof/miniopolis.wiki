@@ -19,7 +19,6 @@ Miniopolis is intended to be a blend between Micropolis (Sim-City) and Factorio.
 The following are tiles which a player can place to grow their development:
 
 * Hydro Power (power)
-* Housing (manpower)
 * Crop Field (food)
 * Pump (water)
 * Sawmill (wood)
@@ -27,7 +26,7 @@ The following are tiles which a player can place to grow their development:
 * Quarry (rock)
 * Junction (connects any resource between buildings)
 * Foundation (turns land into workable ground)
-* Storage (can only be of one non-manpower resource type)
+* Storage (can only be of one resource type; manpower storage is housing, water storage is a water tower, etc.)
 
 ## Future Features
 
