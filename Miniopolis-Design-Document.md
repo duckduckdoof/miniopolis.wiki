@@ -10,7 +10,7 @@ Miniopolis is intended to be a blend between Micropolis (Sim-City) and Factorio.
 * Pulling any resource is at a rate specified by the tile type
 * Certain tiles require connection to resource providers (ex: housing needs connection to food, water)
 * Expansion can only happen adjacent to foundation tiles (which cost resources); i.e. - you cannot just build anywhere on the map
-* Tiles can be upgraded for a more expensive cost (tradeoff between horizontal/vertical space)
+* Tiles can be upgraded to increase capacity/throughput, but at a steep cost (tradeoff between horizontal/vertical space)
 * Ground resources have a limited supply
 
 ## Tile Types
