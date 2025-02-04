@@ -1,5 +1,3 @@
-# Design Features for Miniopolis
-
 This document is intended to be a "master list" of features desirable for the game. This will include the core mechanics/features, and further desired mechanics/features to be added to the development roadmap.
 
 ## Core Features
@@ -9,9 +7,10 @@ Miniopolis is intended to be a blend between Micropolis (Sim-City) and Factorio.
 * 2-D world space
 * real-time environment, with set interval of time as "months" (for resource costs from tiles)
 * Manpower, Food, Water, Power, Wood, Metal, Rock resource types
-* Pulling any resource is at a certain specified rate (which can be upgraded depending on the tile)
+* Pulling any resource is at a certain specified rate
 * Certain tiles require connection to resource providers (ex: housing needs connection to food, water)
-* Expansion can only happen on foundation tiles (which cost resources); i.e. - you cannot just build anywhere on the map
+* Expansion can only happen adjacent to foundation tiles (which cost resources); i.e. - you cannot just build anywhere on the map
+* Tiles can be upgraded for a more expensive cost (tradeoff between horizontal/vertical space)
 
 ## Tile Types
 
@@ -24,5 +23,5 @@ The following are tiles which a player can place to grow their development:
 * Sawmill (wood)
 * Mine (metal)
 * Quarry (rock)
-* Junction (connects buildings)
+* Junction (connects any resource between buildings)
 * Foundation (turns land into workable ground)
