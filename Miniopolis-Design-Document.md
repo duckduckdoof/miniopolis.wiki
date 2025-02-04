@@ -1,1 +1,26 @@
-Welcome to the my-sim-game (now called "miniopolis") wiki!
+# Design Features for Miniopolis
+
+This document is intended to be a "master list" of features desirable for the game. This will include the core mechanics/features, and further desired mechanics/features to be added to the development roadmap.
+
+## Core Features
+
+Miniopolis is intended to be a blend between Micropolis (Sim-City) and Factorio. We want to start with a small, manned development, and build outwards, gathering resources and using them to make our development larger. The following are core features for the game:
+
+* 2-D world space
+* real-time environment, with set interval of time as "months" (for resource costs from tiles)
+* Manpower, Food, Water, Power, Wood, Metal, Rock resource types
+* Pulling any resource is at a certain specified rate (which can be upgraded depending on the tile)
+* Certain tiles require connection to resource providers (ex: housing needs connection to food, water)
+* Expansion can only happen on foundation tiles (which cost resources); i.e. - you cannot just build anywhere on the map
+
+## Tile Types
+
+The following are tiles which a player can place to grow their development:
+
+* Hydro Power (power)
+* Housing (manpower)
+* Crop Field (food)
+* Pump (water)
+* Sawmill (wood)
+* Mine (metal)
+* Quarry (rock)
