@@ -7,7 +7,6 @@ Miniopolis is intended to be a blend between Micropolis (Sim-City) and Factorio.
 * 2-D world space
 * real-time environment, with set interval of time as "months" (for resource costs from tiles)
 * Manpower, Food, Water, Power, Wood, Metal, Rock resource types
-* Global resource supply
 * Pulling any resource is at a rate specified by the tile type
 * Certain tiles require connection to resource providers (ex: housing needs connection to food, water)
 * Expansion can only happen adjacent to foundation tiles (which cost resources); i.e. - you cannot just build anywhere on the map
