@@ -97,3 +97,4 @@ Factories are needed to make any structure, and each structure has a recipe of b
 * Natural Disasters (each with their own affects/movement)
 * Alternate energy forms (solar, wind, nuclear)
 * Fog-of-war (adds risk to exploration)
+* Damage + Upkeep costs (or penalties for "bad placement" of tiles)
