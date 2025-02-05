@@ -13,6 +13,7 @@ Miniopolis is intended to be a blend between Micropolis (Sim-City) and Factorio.
 * Expansion can only happen adjacent to foundation tiles (which cost resources); i.e. - you cannot just build anywhere on the map
 * Tiles can be upgraded to increase capacity/throughput, but at a steep cost (tradeoff between horizontal/vertical space)
 * Ground resources have a limited supply
+* Placing tiles of any kind require them to have been made by a factory. Factories can only produce one tile type at any given time.
 
 ## Tile Types
 
@@ -27,6 +28,7 @@ The following are tiles which a player can place to grow their development:
 * Junction (connects any resource between buildings)
 * Foundation (turns land into workable ground)
 * Storage (can only be of one resource type; manpower storage is housing, water storage is a water tower, etc.)
+* Factory
 
 ## Future Features
 
